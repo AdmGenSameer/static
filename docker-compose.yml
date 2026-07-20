@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  mysite:
+    image: nginx:alpine
+    volumes:
+      - ./:/usr/share/nginx/html:ro # Assuming your HTML/CSS is in the root of the repo
+    networks:
+      - dokploy-network
